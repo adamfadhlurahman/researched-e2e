@@ -38,14 +38,14 @@ You do NOT need to start at Step 1:
 
 ---
 
-## Quick Start
+## Quick Start (Zero Experience Required)
 
-1. **Clone or download** this repository into a project folder (`git clone https://github.com/adamfadhlurahman/researched-e2e.git`).
-2. **Install Python dependencies:**
-   - Windows (PowerShell): `powershell -ExecutionPolicy Bypass -File scripts/setup.ps1`
-   - macOS / Linux: `bash scripts/setup.sh`
-3. *(Optional)* Put your target journal `.docx`/`.tex` template or guidelines in `00. Templates/` and 1-3 prior writing samples in `00. Voice/`.
-4. **Open this folder** in Antigravity / Claude Code / Codex / Cursor and tell the assistant what you want to research or submit in Indonesian or English (no slash commands needed!).
+1. **Download or clone** this repository into a folder (`git clone https://github.com/adamfadhlurahman/researched-e2e.git`).
+2. *(Optional)* Drop your target journal `.docx`/`.tex` template or guidelines into `00. Templates/` and 1-3 prior writing samples into `00. Voice/`.
+3. **Open the folder** in **Antigravity (AGY)**, Claude Code, Codex CLI, or Cursor and simply say **"Halo, bantu aku mulai"** or **"I want to write a paper from scratch"**.
+   - You do NOT need to know CLI commands, Python, or agent skills. The assistant automatically checks your environment (and offers 1-click dependency setup via `scripts/setup.ps1` / `scripts/setup.sh` if needed), asks short numbered questions, and guides you step-by-step until your submission-ready manuscript, cover letter, slides, or rebuttal is done.
+
+*(Optional manual setup if you prefer running the installer yourself beforehand: `powershell -ExecutionPolicy Bypass -File scripts/setup.ps1` on Windows, or `bash scripts/setup.sh` on macOS/Linux).*
 
 For step-by-step walkthroughs and Zotero/Notion/Canva setup, see:
 - [`docs/BEGINNER_GUIDE.md`](./docs/BEGINNER_GUIDE.md)
