@@ -1,0 +1,67 @@
+{
+  "project_name": "My Research Paper",
+  "title": "Fiscal Policy and Clean Technology Adoption: Empirical Evidence",
+  "short_title": "Fiscal Policy & Clean Tech Adoption",
+  "archetype": "empirical_quantitative",
+  "language": "en",
+  "voice_mode": "neutral_high_craft",
+  "blind_review": false,
+  "output_format": "docx",
+  "active_template": "",
+  "citation_provider": "zotero",
+  "citation_style": "APA 7th",
+  "authors": [
+    {
+      "name": "First Author",
+      "affiliation": "Department of Economics, Example University",
+      "email": "author@example.edu",
+      "orcid": "0000-0000-0000-0000",
+      "corresponding": true
+    }
+  ],
+  "keywords": [
+    "environmental economics",
+    "fiscal incentives",
+    "technology adoption"
+  ],
+  "jel_codes": [
+    "Q54",
+    "Q58",
+    "H23"
+  ],
+  "declarations": {
+    "Funding": "This research received no specific grant from funding agencies in the public, commercial, or not-for-profit sectors.",
+    "Conflict of Interest": "The authors declare that they have no competing financial interests or personal relationships.",
+    "Data Availability": "Replication code and de-identified summary data are documented in 02. Data & Analysis/."
+  },
+  "clean_fallback": {
+    "paper_size": "A4",
+    "columns": 1,
+    "font_family": "Times New Roman",
+    "font_size_pt": 11.5,
+    "line_spacing": 1.5
+  },
+  "presentation": {
+    "design_mode": "academic_default",
+    "affiliation_logo": "",
+    "footer_tagline": "",
+    "include_illustrations": true
+  },
+  "paths": {
+    "abstract_md": "03. Drafts/00_Abstract.md",
+    "sections": [
+      "03. Drafts/01_Introduction.md",
+      "03. Drafts/02_Literature_Review.md",
+      "03. Drafts/03_Methods.md",
+      "03. Drafts/04_Results.md",
+      "03. Drafts/05_Discussion_Conclusion.md"
+    ],
+    "figures": {},
+    "zotero_map": "01. Literature/zotero_map.json",
+    "citation_specs": "03. Drafts/citation_specs.json",
+    "output_docx": "04. Output/Manuscript_Ready.docx",
+    "title_page_docx": "04. Output/Title_Page.docx",
+    "cover_letter_docx": "04. Output/Cover_Letter.docx",
+    "output_latex": "04. Output/latex/manuscript.tex"
+  }
+}

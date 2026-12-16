@@ -1,0 +1,14 @@
+---
+description: Universal Research & Manuscript Guardrails for Kit Kajian Revamped (Template-Agnostic ID/EN).
+globs: "**/*"
+alwaysApply: true
+---
+
+# Universal Research & Manuscript Guardrails (Kit Kajian Revamped)
+
+1. Match the researcher's chosen language (**Indonesian** or **English**) and optional personal voice profile (`00. Voice/` -> `scripts/extract_voice_sample.py`).
+2. Keep onboarding friendly for first-time paper writers; explain choices simply and run scripts behind the scenes.
+3. Zero fabrication (`research-hub` contract): verify every statistic against `02. Data & Analysis/` and every citation against `01. Literature/` / Zotero / CrossRef.
+4. Always inspect user templates in `00. Templates/` (`inspect_docx_template.py` / `inspect_latex_template.py`) into `03. Drafts/template_blueprint.json` before building `.docx` or `.tex` outputs.
+5. Pass `humanizer-english` (EN) or `humanizer-indonesia` (ID; zero em-dash `—`) + `scripts/audit_manuscript.py` before final build.
+6. Respect `scripts/output_guard.py`: never pass `--force` to overwrite manually edited `.docx`, `.tex`, or `.pptx` outputs without explicit user confirmation first.

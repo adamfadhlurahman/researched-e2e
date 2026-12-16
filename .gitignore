@@ -1,0 +1,29 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Temporary DOCX, LaTeX & PPTX build artifacts
+04. Output/**/_base_*.docx
+04. Output/**/~$*
+04. Output/pptx/qa_preview/
+04. Output/latex/*.aux
+04. Output/latex/*.log
+04. Output/latex/*.out
+04. Output/latex/*.bbl
+04. Output/latex/*.blg
+04. Output/latex/*.toc
+
+# Local secrets / environment variables & pre-update backups
+.env
+.env.*
+.kit_backup_*/
+.kit_backup_outputs/
+.kit_output_manifest.json
