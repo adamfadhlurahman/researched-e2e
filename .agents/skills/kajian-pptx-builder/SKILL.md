@@ -25,7 +25,7 @@ Follow [`references/custom-design-adaptation.md`](./references/custom-design-ada
 
 ## 2. Hard Craft & Quality Guardrails
 
-1. **100% Native Editable Shapes & Rich Text:** Use `scripts/pptx_kit.py` (`add_cover_slide`, `add_chrome`, `add_textbox`, `add_rect`, `add_tint_band`, `add_dark_card`, `add_circle_num`, `add_arrow_right`, `add_styled_table`, `add_closing_slide`, and `save_presentation_guarded`) with native XML superscripts/subscripts (`CO~2~e`, `R^2^`, `^[1,2]^`).
+1. **100% Native Editable Shapes & Rich Text (`v1.6.2` Cross-Track Craft Floor):** Use `scripts/pptx_kit.py` (`add_cover_slide`, `add_chrome`, `add_textbox`, `add_rect`, `add_tint_band`, `add_dark_card`, `add_circle_num`, `add_arrow_right`, `add_styled_table(..., highlight_rows=...)`, `add_picture_fit(..., snap_bg_hex=theme.canvas_hex)`, `add_closing_slide`, and `save_presentation_guarded`) with native XML superscripts/subscripts (`CO~2~e`, `R^2^`, `^[1,2]^`). Zero fake `|` pipe tables, zero flat all-bold text walls, zero raw ASCII math (`CO2`, `<=`, `>=`, `!=`), and seamless illustration blending via `scripts/snap_canvas_bg.py` (`verify_pptx.py` blocks/flags all four).
 2. **Legible Typography Floor:** Titles `>= 18 pt`, body/cards `>= 10.0 pt` (`10.5-12 pt` target), tables `>= 8.5 pt`. Move dense regression appendices and robustness tables into backup **`Appendix / Lampiran`** slides.
 3. **WCAG AA Contrast (>= 4.5:1) & Zero Layout Monotony:** Never repeat identical 3-card grids on consecutive slides; alternate split cover -> 300 DPI chart + KPI column -> native diagram -> dark contrast callout -> horizontal-rule table.
 4. **Bilingual Anti-AI Copy & Source Traceability:**

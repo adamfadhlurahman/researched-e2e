@@ -8,7 +8,7 @@ license: Apache-2.0
 
 Activate whenever the researcher chooses **Track 3 (Canva Link / Design)** for presentation slides, conference posters, or policy briefing visuals, or shares a Canva link (`canva.com/design/...`, `canva.link/...`).
 
-> **Reference Attribution (Apache-2.0):** Detailed official Canva MCP & CLI procedures live in `./references/` (`canva-agent-guide.md`, `canva-edit-design.md`, `canva-design-feedback.md`, `canva-brand-check.md`, `canva-cli.md`), read **strictly on demand** only when executed.
+> **First-Try Craft Playbook (Mandatory):** Always read [`references/canva-craft-playbook.md`](./references/canva-craft-playbook.md) before editing any Canva slide (split bold/regular hierarchy, zero fake `|` pipe tables, real Unicode math `CO₂`/`≤`/`≥`/`≠`, `scripts/snap_canvas_bg.py` seamless illustration blending, `300 DPI` clip-free charts, and art-director thumbnail critic gate). Detailed official Canva MCP & CLI procedures live in `./references/` (`canva-agent-guide.md`, `canva-edit-design.md`, `canva-design-feedback.md`, `canva-brand-check.md`, `canva-cli.md`), read **strictly on demand** only when executed.
 
 ---
 
