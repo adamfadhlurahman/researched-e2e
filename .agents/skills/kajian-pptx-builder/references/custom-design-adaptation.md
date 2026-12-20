@@ -29,10 +29,11 @@ Even when cloning a custom template, **never blindly copy flaws from a messy ref
    - If the reference deck used cramped `7-9 pt` body text, `pptx_kit.py` + `verify_pptx.py` automatically enforce **`>= 10.0 pt` body / `>= 8.5 pt` tables / `>= 18.0 pt` titles**. Split overflowing content onto a second slide or into `Appendix / Lampiran` slides.
 2. **Contrast Repair:**
    - If the reference mixes dark cards with muted text or pale yellow text on white, compute luminance with `theme.contrast_pair(...)` so dark shapes always receive crisp light text and bright highlight runs, while light shapes receive dark slate/ink text.
-3. **100% Native Editable Objects:**
-   - Do **not** clone content as flattened background bitmaps or screenshot tables. Rebuild every card, badge, chart frame, arrow diagram, and table using native `pptx_kit.py` shapes while preserving the visual grammar of the researcher's reference.
-4. **Synced Data Charts & Relevant Illustrations:**
-   - Call `configure_matplotlib_theme(theme)` so all newly generated `300 DPI` Matplotlib charts adopt the custom `primary`, `secondary`, `accent`, and `canvas` colors instead of clashing with the custom deck.
-   - Match editorial spot illustrations (Cover, Closing, conceptual slides) to the custom canvas & palette and auto-crop borders with `trim_white_border(...)`.
-5. **Non-Negotiable Academic & Anti-AI Hygiene:**
-   - Apply `humanizer-english` (EN) or `humanizer-indonesia` (ID; zero em-dash `—`), zero placeholders, 1-to-1 `[n]` <-> `Sources:` / `Sumber:` parity, natural Speaker Notes, `verify_pptx.py` (`exit 0`), `render_pptx_qa.py` visual PNG review, and `save_presentation_guarded`.
+3. **100% Native Editable Objects & First-Try Taste Parity:**
+   - Do **not** clone content as flattened background bitmaps, screenshot tables, or fake `|` pipe tables. Rebuild every card, badge, chart frame, arrow diagram, KPI strip, and zebra table (`add_styled_table(..., highlight_rows={...})`) using native `pptx_kit.py` shapes while preserving the visual grammar of the researcher's reference.
+   - Separate **bold** headings/kickers from **regular** muted body text, use native XML subscripts/superscripts (`CO~2~e`, `R^2^`) or Unicode math (`≤`, `≥`, `×`, `−`), keep `20-min` talk timing inside Speaker Notes only (zero footer timer / cover meta pills / internal audit notes), include complete **References / Daftar Pustaka** (2-3 slides), and label extra slides **`Appendix / Lampiran 1..N`** (never `"Backup"`).
+4. **Synced Data Charts & Seamless Illustrations (White or Tinted Canvas):**
+   - Call `configure_matplotlib_theme(theme)` (sets `text.parse_math = False` automatically so currency pairs like `US$18-32` never break) so all newly generated `300 DPI` Matplotlib charts adopt the custom `primary`, `secondary`, `accent`, and `canvas` colors.
+   - Match editorial spot illustrations (Cover, Closing, conceptual slides) to the custom canvas & palette and insert via `add_picture_fit(..., auto_trim=True, snap_bg_hex=theme.canvas_hex)` so **tinted** custom canvases have zero faint rectangular box seams.
+5. **Non-Negotiable Academic, Anti-AI & Art-Director Critic Gate:**
+   - Apply `humanizer-english` (EN) or `humanizer-indonesia` (ID; zero em-dash `—`), zero placeholders, 1-to-1 `[n]` <-> `Sources:` / `Sumber:` parity, natural Speaker Notes, `verify_pptx.py` (`exit 0`, resolve warnings too!), `render_pptx_qa.py` slide-by-slide visual PNG critic review, and `save_presentation_guarded`.
