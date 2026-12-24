@@ -1,5 +1,10 @@
 # researched-e2e — End-to-End Template-Agnostic AI Research & Publication Kit
 
+[![CI](https://github.com/adamfadhlurahman/researched-e2e/actions/workflows/ci.yml/badge.svg)](https://github.com/adamfadhlurahman/researched-e2e/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/adamfadhlurahman/researched-e2e?color=brightgreen)](https://github.com/adamfadhlurahman/researched-e2e/releases/latest)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 > **Zero institution lock-in. Zero rigid templates. Bilingual (`English` & `Bahasa Indonesia`).**  
 > Guide complete beginners who have never written a paper — and accelerate senior researchers — from blank observation or raw data all the way to submission-ready **Word (`.docx`)**, **LaTeX (`.tex`/`.bib`/PDF)**, **Double-Blind Title Page & Cover Letter**, **Reviewer Rebuttal (`Response_to_Reviewers.docx`)**, and **Editable Presentation (`.pptx`/Canva)** outputs formatted to **your own target journal or agency template**.
 
