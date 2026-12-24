@@ -111,5 +111,11 @@ All PDF workflows route through an MIT-licensed, layout-aware PDF reader instead
 - **Precision Tables (`--tables`):** Extracts regression, financial, and regulatory annex tables into clean Markdown via `pdfplumber` (MIT).
 - **Scanned PDF Safety Gate:** Automatically flags image-only PDFs with `[NEEDS_OCR]` and exports PNG pages (`--render-png <dir>`) for vision inspection instead of guessing from empty text.
 
-*(No AGPL code is bundled; `pymupdf` and optional `pymupdf4llm==0.3.4` for Python 3.14+/3.15+ are invoked solely as external pip dependencies. See `THIRD_PARTY_NOTICES.md`.)*
+*(Permissive defaults in `requirements.txt`: `pdfplumber` (MIT) & `pypdf` (BSD-3-Clause). Optional `pymupdf` / `pymupdf4llm==0.3.4` (AGPL-3.0) live separately in `requirements-agpl-optional.txt` so commercial operators can avoid AGPL exposure. See `THIRD_PARTY_NOTICES.md`.)*
+
+---
+
+## Support (Optional)
+
+This kit is 100% free & MIT-licensed. If it streamlines your research workflow or submission prep, optional creator support for AI token & testing costs is always appreciated via [Saweria](https://saweria.co/adamfadhlurahman).
 

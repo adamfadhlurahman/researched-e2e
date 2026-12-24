@@ -6,6 +6,8 @@ license: Apache-2.0
 
 # Canva Kajian Studio (Official Canva + Token-Lean + Anti-Slop)
 
+> **Apache-2.0 Modification Notice (Section 4(b)) & Trademark Disclaimer (Section 6):** Modified from [`canva-sdks/canva-skills`](https://github.com/canva-sdks/canva-skills) on **2026-12-24** to add template-agnostic research presentation guardrails, bilingual prose checks, and `canva-craft-playbook.md`. Original `LICENSE` and `NOTICE` are preserved inside this directory. This project is independent and **not affiliated with, endorsed by, or sponsored by Canva**.
+
 Activate whenever the researcher chooses **Track 3 (Canva Link / Design)** for presentation slides, conference posters, or policy briefing visuals, or shares a Canva link (`canva.com/design/...`, `canva.link/...`).
 
 > **First-Try Craft Playbook (Mandatory):** Always read [`references/canva-craft-playbook.md`](./references/canva-craft-playbook.md) before editing any Canva slide (split bold/regular hierarchy, zero fake `|` pipe tables, real Unicode math `CO₂`/`≤`/`≥`/`≠`, `scripts/snap_canvas_bg.py` seamless illustration blending, `300 DPI` clip-free charts, and art-director thumbnail critic gate). Detailed official Canva MCP & CLI procedures live in `./references/` (`canva-agent-guide.md`, `canva-edit-design.md`, `canva-design-feedback.md`, `canva-brand-check.md`, `canva-cli.md`), read **strictly on demand** only when executed.
