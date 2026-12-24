@@ -1,7 +1,3 @@
-# License (Kit Kajian Revamped)
-
-## 1. Original Kit Workflows, Scripts & Orchestration
-
 MIT License
 
 Copyright (c) 2026 Adam Fadhlurahman
@@ -23,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## 2. Bundled Third-Party Open-Source Skills
-
-All bundled third-party agent skills retain their original licenses (**MIT**, **Apache License 2.0**, and **CC0 1.0 Universal**) inside their respective skill directories and are documented in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md).
-
----
-
-## 3. Academic Integrity Disclaimer
-
-Kit Kajian Revamped is a research orchestration, evidence-grounding, and multi-template formatting toolkit. Researchers remain solely responsible for empirical validity, primary data ethics, original scholarly analysis, proper attribution, and compliance with target journal or institutional policies.

@@ -54,13 +54,13 @@ You do **not** have to start from scratch:
 
 ---
 
-## Workspace Architecture (`30` Skills · `21` Scripts)
+## Workspace Architecture (`31` Skills · `25` Scripts)
 
 ```text
 researched-e2e/
 ├── AGENTS.md / CLAUDE.md / GEMINI.md    # Zero-jargon onboarding & orchestration instructions
 ├── .agents/rules/research-guard.md      # Bilingual EN/ID quality, zero-fabrication & output guard rules
-├── .agents/skills/                      # 30 bundled modular skills (with upstream LICENSE files kept intact)
+├── .agents/skills/                      # 31 bundled modular skills (with upstream LICENSE files kept intact)
 ├── 00. Templates/                       # Drop target .docx / .tex/.cls/.bst / Author Guidelines PDFs
 ├── 00. Voice/                           # Optional 1-3 prior papers/essays (ID or EN) for voice cloning
 ├── 01. Literature/                      # PDFs, .bib/.ris exports, zotero_map.json
@@ -68,7 +68,7 @@ researched-e2e/
 ├── 03. Drafts/                          # Research_Blueprint.md, template_blueprint.json, section drafts
 ├── 04. Output/                          # Manuscript_Ready.docx, Title_Page.docx, Cover_Letter.docx, LaTeX/Overleaf ZIP, Rebuttal, PPTX
 ├── docs/                                # BEGINNER_GUIDE.md, ECOSYSTEM_SETUP.md, SUBMISSION_CHECKLIST.md
-└── scripts/                             # 21 tested Python automation, verification, & guard scripts
+└── scripts/                             # 25 tested Python & shell automation, verification, & guard scripts
 ```
 
 ### Reference Manager & Ecosystem Support

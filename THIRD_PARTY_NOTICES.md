@@ -90,3 +90,9 @@ Optionally works with separately installed user software: Zotero Desktop & `54yy
 - `pdfplumber` (MIT License) for structured Markdown table extraction.
 - `pypdf` (BSD-3-Clause License) as pure-Python fallback.
 - `pymupdf` & optional `pymupdf4llm` (AGPL-3.0, Artifex Software) invoked strictly as external user-installed Python packages (no AGPL source code is copied or vendored in this MIT repository).
+
+---
+
+## 4. Academic Integrity Disclaimer
+
+`researched-e2e` is a research orchestration, evidence-grounding, and multi-template formatting toolkit. Researchers remain solely responsible for empirical validity, primary data ethics, original scholarly analysis, proper attribution, and compliance with target journal or institutional policies.
