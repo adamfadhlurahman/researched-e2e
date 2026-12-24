@@ -97,3 +97,14 @@ python scripts/update_kit.py
 Original workflow orchestration, multi-template DOCX/LaTeX cloning scripts, double-blind submission generators, SHA-256 `output_guard.py`, multi-discipline qualitative/SEM skills, and bilingual documentation authored by Adam Fadhlurahman (`@adamfadhlurahman`) are licensed under the **MIT License** ([`LICENSE`](./LICENSE)).
 
 *Academic Integrity Disclaimer:* This repository automates workflow orchestration, literature verification scaffolding, and formatting. Authors remain solely responsible for data accuracy, methodological rigor, ethical compliance, and adherence to target publication policies.
+
+## Upgraded Smart PDF Reader (`scripts/read_pdf_smart.py`)
+
+All PDF workflows route through an MIT-licensed, layout-aware PDF reader instead of raw text dumping:
+- **TOC & Scan Density First (`--toc`):** Inspects bookmarks, page count, and character density before reading large 50-300+ page guidelines or regulations.
+- **Multi-Column & Layout Fidelity (`--pages "1-5,12"`):** Priority waterfall (`pymupdf4llm` -> 2-column block-sorted `pymupdf` -> `pypdf`) with ligature cleanup, broken-hyphen rejoining, running header/footer stripping, and `[p. N]` citation anchors.
+- **Precision Tables (`--tables`):** Extracts regression, financial, and regulatory annex tables into clean Markdown via `pdfplumber` (MIT).
+- **Scanned PDF Safety Gate:** Automatically flags image-only PDFs with `[NEEDS_OCR]` and exports PNG pages (`--render-png <dir>`) for vision inspection instead of guessing from empty text.
+
+*(No AGPL code is bundled; `pymupdf` and optional `pymupdf4llm==0.3.4` for Python 3.14+/3.15+ are invoked solely as external pip dependencies. See `THIRD_PARTY_NOTICES.md`.)*
+
