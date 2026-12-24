@@ -53,3 +53,9 @@ Activate bundled `.agents/skills/` automatically by stage without asking user pe
 
 - **Zero Fabrication (`research-hub`):** Every number, test result, interview excerpt, DOI, and citation must trace to `02. Data & Analysis/`, `01. Literature/`, or verified search outputs.
 - **Anti-Overwrite Guard (`scripts/output_guard.py`):** Never pass `--force` to `build_paper_docx.py`, `build_paper_latex.py`, `build_cover_letter_docx.py`, `build_rebuttal_docx.py`, `update_word_fields.py`, or `pptx_kit.save_presentation_guarded` without explicit user confirmation when exit code `2` (`[GUARD_BLOCKED]`) is returned.
+
+## Smart PDF Reading Rule (`scripts/read_pdf_smart.py`)
+- For PDFs > 10 pages, run `python scripts/read_pdf_smart.py <file.pdf> --toc` first to inspect TOC and scan density.
+- Extract targeted pages with `--pages "1-5,12"` (uses `pymupdf4llm` -> 2-col `pymupdf` -> `pypdf`, cleans ligatures/headers, adds `[p. N]` anchors).
+- Use `--tables` (`pdfplumber`, MIT) for regression, financial, or regulatory annex tables.
+- If output prints `[NEEDS_OCR]`, NEVER guess content: pass `--render-png <dir>` and inspect the rendered PNGs visually.

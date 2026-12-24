@@ -85,3 +85,8 @@ Original components authored by Adam Fadhlurahman (`@adamfadhlurahman`):
 ## 3. Optional External Software & MCP Integrations (Not Bundled)
 
 Optionally works with separately installed user software: Zotero Desktop & `54yyyu/zotero-mcp` (MIT), Mendeley Reference Manager & `pallaprolus/mendeley-mcp` (MIT), EndNote & `gokmengokhan/endnote-mcp` (AGPL-3.0), `paper-search-mcp`, `pymupdf4llm`, `docsqueeze`, `notion-local`, `@canva/cli` / Canva MCP, R/RStudio, Stata, and TeX distributions (`TeX Live` / `MiKTeX` / Overleaf).
+
+## External PDF Dependencies (Installed via pip, Not Bundled)
+- `pdfplumber` (MIT License) for structured Markdown table extraction.
+- `pypdf` (BSD-3-Clause License) as pure-Python fallback.
+- `pymupdf` & optional `pymupdf4llm` (AGPL-3.0, Artifex Software) invoked strictly as external user-installed Python packages (no AGPL source code is copied or vendored in this MIT repository).
