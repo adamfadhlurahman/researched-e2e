@@ -11,12 +11,13 @@ All core `researched-e2e` features run out-of-the-box with Python 3.10+ (no MCP 
      - **Zotero MCP:** `54yyyu/zotero-mcp` (MIT)
      - **Mendeley MCP:** `pallaprolus/mendeley-mcp` (MIT, OAuth API for Mendeley Reference Manager)
      - **EndNote MCP:** `gokmengokhan/endnote-mcp` (AGPL-3.0, standalone external install)
-2. **Academic Search MCPs (`paper-search-mcp`):**
-   - Works seamlessly with `scripts/search_papers.py` (CrossRef + OpenAlex + arXiv) or `paper-search` MCP for 20+ scholarly databases.
+2. **Academic Search (`scripts/search_papers.py` v2.0 & Optional `paper-search-mcp`):**
+   - Built-in `scripts/search_papers.py` defaults to **Open-Access only + auto-download** of verified `%PDF-` files into `01. Literature/` (`_download_manifest.json`) using a 5-layer legal OA waterfall (OpenAlex `locations[]`, `arXiv`/`Europe PMC`/`bioRxiv`/`medRxiv`/`HAL`/`OJS`, Semantic Scholar, optional Unpaywall, and OJS `citation_pdf_url`), gating `zotero_map.json`/`.ris`/`.bib` exports to verified local PDFs only (**No Local PDF = No Cite** unless approved).
+   - Optional `paper-search` MCP adds 20+ scholarly databases (still obey the same Local-First PDF Gate before citing).
 3. **LaTeX / Overleaf:**
    - Even without a local TeX installation, `scripts/build_paper_latex.py` builds clean `.tex`, `references.bib`, figures, and an upload-ready `*_overleaf_bundle.zip`.
    - For local PDF compilation, install **MiKTeX** (Windows) or **TeX Live** (macOS/Linux).
 4. **PDF Reading for Heavy Multi-Column Papers:**
-   - Core scripts already include `pymupdf` and `pypdf`. Pairing with `pymupdf4llm` or `docsqueeze` saves massive context tokens on 50+ page appendices or systematic reviews.
+   - Permissive defaults in `requirements.txt` use `pdfplumber` (MIT) and `pypdf` (BSD-3-Clause). Optional `AGPL-3.0` acceleration (`pymupdf` / `pymupdf4llm==0.3.4`) lives separately in `requirements-agpl-optional.txt`. Pairing with `docsqueeze` saves context tokens on 50+ page appendices or systematic reviews.
 5. **Notion & Canva (Optional):**
    - Configure `NOTION_TOKEN` + database IDs in `.env` for `scripts/sync_notion.py`, or connect Official Canva MCP / `@canva/cli` for Track 3 presentation editing.
