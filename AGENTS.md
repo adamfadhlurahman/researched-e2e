@@ -59,3 +59,8 @@ Activate bundled `.agents/skills/` automatically by stage without asking user pe
 - Extract targeted pages with `--pages "1-5,12"` (uses `pymupdf4llm` -> 2-col `pymupdf` -> `pypdf`, cleans ligatures/headers, adds `[p. N]` anchors).
 - Use `--tables` (`pdfplumber`, MIT) for regression, financial, or regulatory annex tables.
 - If output prints `[NEEDS_OCR]`, NEVER guess content: pass `--render-png <dir>` and inspect the rendered PNGs visually.
+
+## Local-First Open-Access Paper Gate (`scripts/search_papers.py`)
+- **Open-Access & Auto-Download First:** Always search via `python scripts/search_papers.py "<query>"` (defaults to `--oa-only` ON and auto-downloads verified `%PDF-` files into `01. Literature/` + `_download_manifest.json`). Never recommend paywalled sites as primary sources when legal OA papers or preprints (arXiv, Europe PMC, institutional repos) exist.
+- **No Local PDF = No Cite (Unless Approved):** NEVER draft manuscript claims or cite a paper solely from a web snippet or abstract when it is missing from `01. Literature/`. Read downloaded PDFs from local disk via `read_pdf_smart.py` instead of re-browsing the web.
+- **Transparent Paywall Handling:** Report any `PAYWALLED` / `FAILED_OA_UNAVAILABLE` items **before** drafting. Only cite them if the user uploads the PDF into `01. Literature/` OR explicitly approves a marked `[ABSTRACT_ONLY]` reference (never invent methods, results, or page numbers).

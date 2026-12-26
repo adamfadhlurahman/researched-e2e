@@ -2,6 +2,15 @@
 
 All notable changes verified from Git history in `adamfadhlurahman/researched-e2e`.
 
+## `v1.2.1` (2026-12-26) - Open-Access-First Auto-Download & Local-PDF Citation Gate
+- **Upgraded `scripts/search_papers.py` v2.0 (MIT, stdlib-only):**
+  - Default behavior now enforces `--oa-only` ON and auto-downloads verified full-text PDFs into `01. Literature/` (`--download` ON by default; pass `--include-paywalled` or `--no-download` only when explicitly requested).
+  - Added 5-layer legal OA resolution waterfall: ALL OpenAlex `locations[]` (not just `best_oa_location`), smart repository URL transforms (`arXiv`, `Europe PMC`/`PMC`, `bioRxiv`/`medRxiv`, `HAL`, `OJS` view->download), Semantic Scholar Graph API (`openAccessPdf`), optional Unpaywall (`--unpaywall-email` / `UNPAYWALL_EMAIL`), and OA landing-page `<meta name="citation_pdf_url">` discovery. Zero piracy sites or paywall bypasses.
+  - Fixed `NoneType.lower()` crash on OpenAlex `oa_url: null` and added OpenAlex/CrossRef OA enrichment to `--doi` lookups.
+  - Enforced strict binary PDF verification (`%PDF-` magic header, `>= 10 KB`, atomic temp-file replace) rejecting paywall HTML/login pages, plus local cache deduplication (`LOCAL_CACHED`).
+  - Added `01. Literature/_download_manifest.json` (`DOWNLOADED_OK`, `LOCAL_CACHED`, `FAILED_OA_UNAVAILABLE`, `PAYWALLED`) and gated `zotero_map.json` / `.ris` / `.bib` exports to **verified local PDFs only** by default (override: `--export-unverified`).
+- **Strict Local-First Paper Gate (`AGENTS.md`, `.agents/rules/research-guard.md`):** No local PDF = no cite unless the researcher uploads the PDF or explicitly approves a marked `[ABSTRACT_ONLY]` reference; agents must read downloaded PDFs from disk via `read_pdf_smart.py` instead of re-browsing web abstracts.
+
 ## `v1.2.0` (2026-12-24) - Smart PDF Reader
 - Added MIT-licensed `scripts/read_pdf_smart.py`: TOC/scan-density inspection (`--toc`), 2-column reading order (`pymupdf4llm` -> `pymupdf` -> `pypdf`), ligature/hyphen/running-header cleanup, `[p. N]` anchors, `pdfplumber` Markdown tables (`--tables`), and scanned PDF gate (`[NEEDS_OCR]` + `--render-png`).
 - Updated `requirements.txt` (`pdfplumber`, `pypdf`, safe `pymupdf4llm==0.3.4` note for Python 3.14+/3.15+), `AGENTS.md`, `THIRD_PARTY_NOTICES.md`, and `README.md`.
