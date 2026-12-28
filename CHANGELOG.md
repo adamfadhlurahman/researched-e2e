@@ -2,6 +2,14 @@
 
 All notable changes verified from Git history in `adamfadhlurahman/researched-e2e`.
 
+## `v1.2.2` (2026-12-28) - Smart PDF Reader v2.0 (Automated Table QA & Page-Split Detection)
+- **Upgraded `scripts/read_pdf_smart.py` v2.0 (MIT):**
+  - Removed unnecessary `pymupdf` import from `--tables` so table extraction runs purely on `pdfplumber` (MIT, zero AGPL dependency required).
+  - Added `validate_table()` running **before** Markdown right-padding: flags `ragged_rows`, `merged_cell_suspect` (header `colspan` / body `rowspan` `None` gaps), `high_empty_ratio`, `numeric_drift` (shifted prose or collapsed adjacent decimal numbers like `"12.4 58.9"`), `empty_header`, and `single_col_table`.
+  - Added `detect_page_splits()` to catch consecutive-page continuations (`repeated_header` and `headerless_continuation`).
+  - Added opt-in `--stitch-tables` (merges only high-confidence `repeated_header` chains, preserving `[p. X-Y]` anchors), `--json` envelope on `--tables`, and `--strict-tables` (exit code `2` on `TABLE_NEEDS_VISUAL_CHECK`).
+  - Verified with 14 unit tests plus a live 48-page PDF run (detected 8 single-column layout boxes, 6 consecutive continuation splits, and 1 flagged table).
+
 ## `v1.2.1` (2026-12-26) - Open-Access-First Auto-Download & Local-PDF Citation Gate
 - **Upgraded `scripts/search_papers.py` v2.0 (MIT, stdlib-only):**
   - Default behavior now enforces `--oa-only` ON and auto-downloads verified full-text PDFs into `01. Literature/` (`--download` ON by default; pass `--include-paywalled` or `--no-download` only when explicitly requested).
