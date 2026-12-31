@@ -2,6 +2,14 @@
 
 All notable changes verified from Git history in `adamfadhlurahman/researched-e2e`.
 
+## `v1.3.0` (2026-12-31) - Quantitative & Qualitative App Bridges (Layer 1 Bundles + Layer 2 MCP Guide)
+- **Layer 1: Built-in "Verify-Your-Own-App" Exporters (Zero MCP Required):**
+  - Added `scripts/export_quant_bundle.py` (MIT): exports runnable verification bundles for **Stata** (`data.dta` + `verify_stata.do`), **SPSS** (`data.sav` via optional `pyreadstat` + `verify_spss.sps`), **EViews** (`data.xlsx` + `verify_eviews.prg`), **R / RStudio / Jamovi / JASP** (`data.csv` + `verify_r.R`), and **SmartPLS** (`data_smartpls.csv` + `model_spec.md` + R `seminr` note).
+  - Added `scripts/export_qual_bundle.py` (MIT, 100% stdlib): exports open-standard **REFI-QDA** packages (`project.qdpx` + `codebook.qdc`) compatible with **NVivo, ATLAS.ti, MAXQDA, and QualCoder** (`Taguette` `.qdc` reference + `coding_matrix.csv` for **Dedoose/Excel**), complete with XML GUID integrity verification, exact character-offset `PlainTextSelection`, and flagged unmatched quotes.
+- **Layer 2: Optional Live MCP Guide & Auto-Detection:**
+  - Added `docs/QUANT_QUAL_APPS.md` listing license-verified MIT MCP bridges (`hanlulong/stata-mcp`, `kinginsun/spss-mcp`, `merwanroudane/MCP_EVIEWS`, `posit-dev/mcptools`, `wby0506/rstudio-mcp`, `yjm110517/jamovi-mcp`) plus honest license notes for **NVivo / ATLAS.ti / QualCoder (LGPL-3.0)** and **SmartPLS**.
+  - Updated `scripts/setup_check.py` to detect locally installed desktop quant/qual apps and optional `pyreadstat`.
+
 ## `v1.2.2` (2026-12-28) - Smart PDF Reader v2.0 (Automated Table QA & Page-Split Detection)
 - **Upgraded `scripts/read_pdf_smart.py` v2.0 (MIT):**
   - Removed unnecessary `pymupdf` import from `--tables` so table extraction runs purely on `pdfplumber` (MIT, zero AGPL dependency required).

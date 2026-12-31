@@ -21,3 +21,5 @@ All core `researched-e2e` features run out-of-the-box with Python 3.10+ (no MCP 
    - Permissive defaults in `requirements.txt` use `pdfplumber` (MIT) and `pypdf` (BSD-3-Clause). Optional `AGPL-3.0` acceleration (`pymupdf` / `pymupdf4llm==0.3.4`) lives separately in `requirements-agpl-optional.txt`. Pairing with `docsqueeze` saves context tokens on 50+ page appendices or systematic reviews.
 5. **Notion & Canva (Optional):**
    - Configure `NOTION_TOKEN` + database IDs in `.env` for `scripts/sync_notion.py`, or connect Official Canva MCP / `@canva/cli` for Track 3 presentation editing.
+6. **Quantitative & Qualitative App Bridges:**
+   - See [`QUANT_QUAL_APPS.md`](./QUANT_QUAL_APPS.md) for Layer 1 verification exporters (`scripts/export_quant_bundle.py`, `scripts/export_qual_bundle.py` REFI-QDA `.qdpx`/`.qdc`) and Layer 2 license-verified optional MCP servers (**Stata, SPSS, EViews, R/RStudio, Jamovi, JASP, NVivo, ATLAS.ti, QualCoder**).

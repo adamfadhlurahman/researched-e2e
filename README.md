@@ -54,7 +54,7 @@ You do **not** have to start from scratch:
 
 ---
 
-## Workspace Architecture (`31` Skills · `25` Scripts)
+## Workspace Architecture (`31` Skills · `27` Scripts)
 
 ```text
 researched-e2e/
@@ -68,12 +68,13 @@ researched-e2e/
 ├── 03. Drafts/                          # Research_Blueprint.md, template_blueprint.json, section drafts
 ├── 04. Output/                          # Manuscript_Ready.docx, Title_Page.docx, Cover_Letter.docx, LaTeX/Overleaf ZIP, Rebuttal, PPTX
 ├── docs/                                # BEGINNER_GUIDE.md, ECOSYSTEM_SETUP.md, SUBMISSION_CHECKLIST.md
-└── scripts/                             # 25 tested Python & shell automation, verification, & guard scripts
+└── scripts/                             # 27 tested Python & shell automation, verification, & guard scripts
 ```
 
 ### Reference Manager & Ecosystem Support
 * **Built-in Zero-MCP Support:** Zotero Desktop Local API, Mendeley Desktop legacy SQLite, plus `.bib` / `.ris` / CSL-JSON imports covering **Mendeley Reference Manager, EndNote, JabRef, Paperpile, and Google Scholar** (`scripts/build_zotero_map.py`).
 * **Optional External MCPs:** Compatible with `54yyyu/zotero-mcp` (MIT), `pallaprolus/mendeley-mcp` (MIT), `gokmengokhan/endnote-mcp` (AGPL-3.0, separate install), `paper-search-mcp`, `notion-local`, and Canva Official MCP / `@canva/cli`. See [`docs/ECOSYSTEM_SETUP.md`](./docs/ECOSYSTEM_SETUP.md).
+* **Quant & Qual App Bridges (Layer 1 + Layer 2):** Built-in exporters (`scripts/export_quant_bundle.py` for **Stata/SPSS/EViews/R/Jamovi/SmartPLS** and `scripts/export_qual_bundle.py` REFI-QDA `.qdpx`/`.qdc` for **NVivo/ATLAS.ti/MAXQDA/QualCoder/Dedoose**) plus verified MIT MCP guide in [`docs/QUANT_QUAL_APPS.md`](./docs/QUANT_QUAL_APPS.md).
 
 ---
 
